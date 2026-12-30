@@ -1,0 +1,13 @@
+{
+  "name": "assignment2-student-crud-api",
+  "version": "1.0.0",
+  "description": "Assignment 2 - RESTful API with Express and MongoDB (CRUD)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
